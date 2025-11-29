@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel</title>
+    <link rel="stylesheet" href="./painel.css">
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="./imagens/logo.png"
+            alt="Logo Hospital Centenário">
+    </header>
+
+    <div class="container-wrapper">
+        <div class="container">
+            
+            <div class="title-bar">
+                <h1 class="title-text">CHAMADA DE PACIENTES</h1>
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>NOME</th>
+                        <th id="thStatus">STATUS / SALA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="paciente-linha">
+                        <td class="nome" id="nomeAtual">Aguardando chamada... <span class="status-dot" id="status-dot-Atual"></span></td>
+                        <td class="status" id="status-Atual">---</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div id="gray-part">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>NOME</th>
+                            <th id="thStatus">STATUS / SALA</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historico-body">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="./painel.js"></script>
+</body>
+
+</html>

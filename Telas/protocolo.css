@@ -1,0 +1,165 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+    text-align: center;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 5px 0;
+}
+
+.logo {
+    width: 10%; /* Ajustado para um tamanho fixo, pois 10% pode variar */
+}
+
+.container-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.container {
+    background: white;
+    width: 80%;
+    max-width: 900px;
+    padding: 10px 40px 40px 40px; /* Padding interno para o conteúdo */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title-bar {
+    padding-top: 20px;
+}
+
+.title-text {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    font-weight: normal;
+    margin: 20px 0 30px 0;
+    text-align: left;
+}
+
+/* --- ESTILIZAÇÃO DA CLASSIFICAÇÃO --- */
+
+.classificacao-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza a coluna principal */
+    width: 100%;
+}
+
+.urgencia-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px; /* Espaço entre as linhas de urgência */
+}
+
+/* Conteúdo à esquerda (Tempo/Descrição) */
+.left-content {
+    width: 20%; /* Reserva espaço para o texto da esquerda */
+    text-align: right;
+    padding-right: 15px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #555;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.tempo {
+    display: block; /* Garante que '0 MIN' e 'ATENDIMENTO IMEDIATO' fiquem alinhados */
+    margin-top: -10px; /* Ajuste fino para alinhar o texto com a bolinha */
+}
+
+
+/* Conector (Bolhinha e Linha) */
+.connector {
+    display: flex;
+    align-items: center;
+    width: 50px; /* Largura fixa para a linha e a bolinha */
+}
+
+.dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    flex-shrink: 0; /* Impede que a bolinha encolha */
+    z-index: 2; /* Garante que a bolinha fique por cima da linha */
+}
+
+.line {
+    border-top: 2px dashed #999; /* Linha tracejada */
+    width: 100%;
+    margin-left: -5px; /* Sobrepõe a linha um pouco no dot para criar a conexão */
+}
+
+/* Caixas de Status (Direita) */
+.status-box {
+    flex-grow: 1; /* Ocupa o restante do espaço */
+    padding: 15px 20px;
+    border-radius: 5px;
+    color: white;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    width: 0;
+
+}
+
+.status-box.red-bg {
+    width: 600px;
+}
+
+.status-box.orange-bg {
+    width: 750px;
+}
+
+.status-box.yellow-bg {
+    width: 900px;
+}
+
+.status-box.green-bg {
+    width: 1050px;
+}
+
+.status-box.blue-bg {
+    width: 1200px;
+}
+
+.status-title {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.status-description {
+    font-size: 0.9em;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* --- CORES DE FUNDO E PONTOS --- */
+.red { background-color: #e50000;}
+.orange { background-color: #ff6600; }
+.yellow { background-color: #ffcc00; }
+.green { background-color: #6aa84f; }
+.blue { background-color: #4a86e8; }
+
+.red-bg { background-color: #e50000; }
+.orange-bg { background-color: #ff6600; }
+.yellow-bg { 
+    background-color: #ffcc00; 
+    color: #333; /* Texto escuro na cor amarela */
+}
+.green-bg { background-color: #6aa84f; }
+.blue-bg { background-color: #4a86e8; }

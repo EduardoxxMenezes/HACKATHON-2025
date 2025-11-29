@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e9e5e9;
+}
+
+header {
+    text-align: center;
+    padding: 5px 0;
+}
+
+.logo {
+    width: 10%;
+}
+
+.container-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.container {
+    color: rgb(57, 57, 57);
+    background: white;
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex; 
+    flex-direction: column;
+    min-height: 500px;
+    height: auto;
+    position: relative;
+    padding-bottom: 0;
+}
+
+#nomeAtual  {
+    background-color: #f0f0f0;
+}
+
+#status-Atual   {
+    background-color: #f0f0f0;
+}
+
+
+#gray-part {
+    background-color: #f0f0f0;
+    width: 100%;
+    height: auto;
+    opacity: 1;
+    padding-bottom: 20px;
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+.title-bar {
+    display: flex;
+    align-items: center;
+    background-color: #004c99;
+    color: white;
+    padding: 15px 20px;
+    margin-bottom: 40px;
+    border-radius: 8px 8px 0 0;
+}
+
+.logo-pequena {
+    width: 30px;
+    margin-right: 20px;
+    filter: invert(1);
+}
+
+.title-text {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+    transform: translateX(-25px);
+}
+
+table {
+    width: 95%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+thead th {
+    font-size: 0.9em;
+    font-weight: bold;
+    text-align: left;
+    padding: 10px 0;
+    color: rgb(57, 57, 57);
+    padding-right: 20px;
+    text-transform: uppercase;
+}
+
+thead tr {
+    border-bottom: 2px solid #ccc;
+}
+
+tbody tr {
+    background-color: #fefefe;
+}
+
+tbody td {
+    padding: 15px 0;
+    font-size: 1.4em;
+    font-weight: 500;
+    color: #333;
+    text-align: left;
+    padding-right: 20px;
+}
+
+td.nome {
+    width: 50%;
+}
+
+#thStatus   {
+    text-align: right;
+}
+
+td.status {
+    width: 30%;
+    text-align: right;
+    font-weight: 600;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+.status-dot.blue {
+    background-color: #007bff;
+}
+
+.status-dot.yellow {
+    background-color: #ffc107;
+}
+
+.status-dot.green {
+    background-color: #28a745;
+}
+
+.status-dot.orange {
+    background-color: #ff9800; 
+}
+
+.status-dot.red {
+    background-color: #dc3545; 
+}

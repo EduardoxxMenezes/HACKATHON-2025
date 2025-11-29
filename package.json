@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "@wppconnect-team/wppconnect": "^1.37.8",
+    "axios": "^1.13.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "ngrok": "^5.0.0-beta.2",
+    "oracledb": "^6.10.0",
+    "qrcode-terminal": "^0.12.0",
+    "reflect-metadata": "^0.2.2",
+    "ts-node-dev": "^2.0.0",
+    "twilio": "^5.10.6",
+    "typeorm": "^0.3.27",
+    "typescript": "^5.9.3"
+  },
+  "name": "teste2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx ts-node-dev src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
